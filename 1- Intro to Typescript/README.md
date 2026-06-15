@@ -66,5 +66,5 @@
     console.log(greet2(true));  // Error: Argument of type 'boolean' is not assignable to parameter of type 'string'.
 ```
 
-### Typescript Background
+### Typescript Playground
 - Its a place to practice typescript online.
