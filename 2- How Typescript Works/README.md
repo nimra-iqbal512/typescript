@@ -37,7 +37,7 @@
 - *5* -> NUMBER (5)
 - *+* -> PLUS_OPERATOR
 - *10* -> NUMBER (10)
-- *Note* The lexer does not care if *x = 5 + 10* makes mathematical sense; it only cares that every individual piece is a real *word* in the language.
+- *Note* The lexer does not care if *x = 5 + 10* makes mathematical sense; it only cares that every individual piece is a real *word* in the language. For lexer, *x + 5 = 10* is also valid.
 **Parser's Job**
 - The parser takes that list of tokens and checks the structural rules. It sees that an identifier is followed by an assignment and an addition expression, meaning the grammer is valid. It then constructs an *AST* that visually maps out how the code should execute.
 ```js

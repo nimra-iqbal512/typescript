@@ -21,7 +21,7 @@
 - This will add typescript as *devDependencies* in package.json.
 
 ```bash
-    npx tsc init
+    npx tsc --init
 ```
 - *tsc* is the typescript compiler in node modules. 
 - It initializes a typescript project and creates a tsconfig.json file.
@@ -37,7 +37,7 @@
     "module": "nodenext",
     "target": "esnext",
 ```
-- The *rootDir* and *outDir* is important as they tell where our code files should be. The *target* is also considered imortant.
+- The *rootDir* and *outDir* is important as they tell where our code files should be. The *target* is also considered important.
 
 **src and dist folders:** Create an src folder and a dist folder at root level. A file *index.ts* inside the src folder.
 - The *index.ts* has the following code.
@@ -66,4 +66,4 @@ This bash command executes the code and converts to .js and other types. The *in
         "dev": "npx tsc"
     },
 ```
-- We can also write scripts like these.
+- We can also write scripts like these in package.json.
